@@ -1,11 +1,11 @@
 # 🎯 Target Open Source Starter Issues
 
-> Automatically generated on **2026-11-30 06:17:09 UTC**
-> Total Available Issues Found: **177**
+> Automatically generated on **2026-12-01 14:22:51 UTC**
+> Total Available Issues Found: **175**
 
 | Repository | Issue Title | Labels | Created |
 | :--- | :--- | :--- | :--- |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/35497)** | [Fix broken links in the documentation (#35497)](https://github.com/scikit-learn/scikit-learn/issues/35497) | `Sprint`, `good first issue`, `Needs Decision` | 2026-11-23 |
+| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/35497)** | [Fix broken links in the documentation (#35497)](https://github.com/scikit-learn/scikit-learn/issues/35497) | `good first issue`, `Meta-issue` | 2026-11-23 |
 | **[pola-rs/polars](https://github.com/pola-rs/polars/issues/29641)** | [Incorrect CSV for `decimal_comma` and `float_scientific` (#29641)](https://github.com/pola-rs/polars/issues/29641) | `bug`, `good first issue`, `accepted` | 2026-09-29 |
 | **[pola-rs/polars](https://github.com/pola-rs/polars/issues/21898)** | [`pl.datetime` needs a way to fail silently (#21898)](https://github.com/pola-rs/polars/issues/21898) | `bug`, `good first issue`, `python` | 2025-03-23 |
 | **[astronomer/astro-sdk](https://github.com/astronomer/astro-sdk/issues/1920)** | [Add `task_id` param in load_file example DAG (#1920)](https://github.com/astronomer/astro-sdk/issues/1920) | `feature`, `good first issue` | 2023-05-04 |
@@ -29,7 +29,6 @@
 | **[pola-rs/polars](https://github.com/pola-rs/polars/issues/7397)** | [Extend `strptime` functionality to parse Duration strings (#7397)](https://github.com/pola-rs/polars/issues/7397) | `help wanted`, `enhancement`, `accepted` | 2023-03-07 |
 | **[pola-rs/polars](https://github.com/pola-rs/polars/issues/3520)** | [Support HDF5 reading/writing (with optional dependencies) (#3520)](https://github.com/pola-rs/polars/issues/3520) | `help wanted`, `python`, `enhancement` | 2022-05-28 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/23180)** | [Investigate SAG/SAGA solver (#23180)](https://github.com/scikit-learn/scikit-learn/issues/23180) | `Bug`, `Moderate`, `help wanted` | 2022-04-21 |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/22881)** | [Improve tests to make them run on variously typed data using the `global_dtype` fixture (#22881)](https://github.com/scikit-learn/scikit-learn/issues/22881) | `help wanted`, `Hard`, `module:test-suite` | 2022-03-17 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/21699)** | [MeanThreshold, MedianThreshold, and other threshold support in GenericUnivariateSelect (#21699)](https://github.com/scikit-learn/scikit-learn/issues/21699) | `New Feature`, `Moderate`, `help wanted` | 2021-11-17 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/21665)** | [Mean Standardized Log Loss (MSLL) for uncertainty aware regression models (#21665)](https://github.com/scikit-learn/scikit-learn/issues/21665) | `New Feature`, `help wanted`, `module:gaussian_process` | 2021-11-14 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/21490)** | [[DOC] Outdated description of attributes oob_decision_function_ and oob_prediction_ in bagging estimators (#21490)](https://github.com/scikit-learn/scikit-learn/issues/21490) | `Regression`, `help wanted` | 2021-10-28 |
@@ -49,7 +48,6 @@
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/18017)** | [Implement scorers that evaluate return_std (#18017)](https://github.com/scikit-learn/scikit-learn/issues/18017) | `New Feature`, `help wanted` | 2020-07-28 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17960)** | [Single linkage option in Agglomerative causes MemoryError for very large numbers (#17960)](https://github.com/scikit-learn/scikit-learn/issues/17960) | `Bug`, `help wanted`, `module:cluster` | 2020-07-20 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17798)** | [[0.23.1] AdaBoostRegressor failes on arm(rhel) processors (#17798)](https://github.com/scikit-learn/scikit-learn/issues/17798) | `Bug`, `help wanted`, `module:ensemble` | 2020-07-01 |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17171)** | [How to get eigenvectors of kernel pca (#17171)](https://github.com/scikit-learn/scikit-learn/issues/17171) | `Documentation`, `help wanted`, `module:decomposition` | 2020-05-09 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17140)** | [impute.KNNImputer always uses just the mean value (#17140)](https://github.com/scikit-learn/scikit-learn/issues/17140) | `Documentation`, `help wanted`, `module:impute` | 2020-05-06 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16955)** | [BUG: Test failure on ppc64le (#16955)](https://github.com/scikit-learn/scikit-learn/issues/16955) | `Bug`, `help wanted`, `module:test-suite` | 2020-04-18 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16512)** | [problem with nearest neighbor indices in locally_linear_embedding (#16512)](https://github.com/scikit-learn/scikit-learn/issues/16512) | `help wanted`, `Needs Benchmarks`, `module:neighbors` | 2020-02-21 |
