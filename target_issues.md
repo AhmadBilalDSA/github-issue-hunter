@@ -1,7 +1,7 @@
 # 🎯 Target Open Source Starter Issues
 
-> Automatically generated on **2026-12-19 03:55:13 UTC**
-> Total Available Issues Found: **173**
+> Automatically generated on **2026-12-20 03:43:29 UTC**
+> Total Available Issues Found: **171**
 
 | Repository | Issue Title | Labels | Created |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +46,6 @@
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/18017)** | [Implement scorers that evaluate return_std (#18017)](https://github.com/scikit-learn/scikit-learn/issues/18017) | `New Feature`, `help wanted` | 2020-07-28 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17960)** | [Single linkage option in Agglomerative causes MemoryError for very large numbers (#17960)](https://github.com/scikit-learn/scikit-learn/issues/17960) | `Bug`, `help wanted`, `module:cluster` | 2020-07-20 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/17140)** | [impute.KNNImputer always uses just the mean value (#17140)](https://github.com/scikit-learn/scikit-learn/issues/17140) | `Documentation`, `help wanted`, `module:impute` | 2020-05-06 |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16955)** | [BUG: Test failure on ppc64le (#16955)](https://github.com/scikit-learn/scikit-learn/issues/16955) | `Bug`, `help wanted`, `module:test-suite` | 2020-04-18 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16512)** | [problem with nearest neighbor indices in locally_linear_embedding (#16512)](https://github.com/scikit-learn/scikit-learn/issues/16512) | `help wanted`, `Needs Benchmarks`, `module:neighbors` | 2020-02-21 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16371)** | [No hyperparameter optimization example/tutorial incorporating warmstart (#16371)](https://github.com/scikit-learn/scikit-learn/issues/16371) | `Documentation`, `help wanted` | 2020-02-03 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/16370)** | [Lack of comparisons between regression forest split criteria (#16370)](https://github.com/scikit-learn/scikit-learn/issues/16370) | `Documentation`, `help wanted`, `module:ensemble` | 2020-02-03 |
@@ -81,7 +80,6 @@
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13989)** | [GaussianProcessRegressor multi-output underlying mechanics? (#13989)](https://github.com/scikit-learn/scikit-learn/issues/13989) | `Documentation`, `help wanted`, `module:gaussian_process` | 2019-05-30 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13921)** | [Error when computing the gradient of a derivative with Gaussian process regression in scikit (#13921)](https://github.com/scikit-learn/scikit-learn/issues/13921) | `Enhancement`, `help wanted`, `module:gaussian_process` | 2019-05-21 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13852)** | [BayesianRidge scores_ formula seems a bit inaccurate (#13852)](https://github.com/scikit-learn/scikit-learn/issues/13852) | `help wanted`, `module:linear_model` | 2019-05-10 |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13794)** | [train_test_split with stratify causing integer overflow (32bit version) (#13794)](https://github.com/scikit-learn/scikit-learn/issues/13794) | `Moderate`, `help wanted`, `module:preprocessing` | 2019-05-06 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13756)** | [[idea] extend attributes of RFECV to indicate order of feature elimination (#13756)](https://github.com/scikit-learn/scikit-learn/issues/13756) | `Enhancement`, `Moderate`, `help wanted` | 2019-05-01 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13557)** | [cross_validate hang randomly when training svc with polynomial kernel. (#13557)](https://github.com/scikit-learn/scikit-learn/issues/13557) | `Bug`, `help wanted`, `module:svm` | 2019-04-02 |
 | **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn/issues/13556)** | [More details about the Crammer-Singer method for LinearSVM (#13556)](https://github.com/scikit-learn/scikit-learn/issues/13556) | `Documentation`, `help wanted`, `Needs Benchmarks` | 2019-04-02 |
